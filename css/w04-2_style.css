@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  background-color: rgba(255, 123, 0, 0.664);
+}
+
+header {
+  background: linear-gradient(
+    to right,
+    rgb(185, 32, 12),
+    rgba(245, 119, 81, 0.788)
+  );
+  padding: 30px 0;
+  text-align: center;
+}
+
+header h1 {
+  color: rgb(253, 253, 253);
+
+  font-size: 48px;
+}
+
+header a {
+  color: aliceblue;
+}
+
+header p {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.container {
+  max-width: 1000px;
+  width: 80%;
+  margin: 0 auto;
+}
+
+.card {
+  background-color: antiquewhite;
+  padding: 20px;
+
+  margin-bottom: 20px;
+
+  border-radius: 10px;
+  box-shadow: 2px 4px 18px rgba(59, 57, 57, 0.726);
+}
+
+pre {
+  background-color: bisque;
+  border-left: 4px solid rgb(223, 91, 14);
+
+  margin: 20px 0;
+}
+
+.note {
+  background-color: rgb(248, 235, 54);
+  color: rgb(255, 68, 0);
+
+  border-left: 4px solid rgb(223, 91, 14);
+
+  padding-left: 20px;
+}
+
+.note::before {
+  content: " I LOVE 2Ectay ";
+}
+
+.teb {
+  padding-left: 50px;
+}
+
+.line-space {
+  line-height: 3;
+}
+
+footer {
+  text-align: right;
+  padding-bottom: 50px;
+}
+
+.hero {
+  padding: 40px 0;
+}
